@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none">
+  <defs>
+    <linearGradient id="c1Shield" x1="60" y1="16" x2="260" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7357FF" />
+      <stop offset="50%" stop-color="#2E86FF" />
+      <stop offset="100%" stop-color="#00D9FF" />
+    </linearGradient>
+    <linearGradient id="c1Hull" x1="160" y1="22" x2="160" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FF" />
+      <stop offset="55%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="c1Wing" x1="64" y1="108" x2="256" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7357FF" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#00D9FF" />
+    </linearGradient>
+    <linearGradient id="c1Beam" x1="160" y1="6" x2="160" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="160" cy="112" rx="118" ry="62" stroke="url(#c1Shield)" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 8" />
+  <line x1="160" y1="6" x2="160" y2="44" stroke="url(#c1Beam)" stroke-width="3" stroke-linecap="round" />
+  <polygon points="160,36 184,88 258,128 216,136 178,124 160,152 142,124 104,136 62,128 136,88" fill="url(#c1Wing)" stroke="url(#c1Shield)" stroke-width="2" />
+  <polygon points="160,32 178,94 160,144 142,94" fill="url(#c1Hull)" />
+  <polygon points="160,54 168,84 160,98 152,84" fill="#00D9FF" />
+  <polygon points="148,144 160,174 172,144" fill="#7357FF" fill-opacity="0.85" />
+  <polygon points="153,144 160,164 167,144" fill="#00D9FF" />
+  <line x1="92" y1="126" x2="122" y2="112" stroke="#7357FF" stroke-width="2" stroke-linecap="round" />
+  <line x1="228" y1="126" x2="198" y2="112" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" />
+</svg>

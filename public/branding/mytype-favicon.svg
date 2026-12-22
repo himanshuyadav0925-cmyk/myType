@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mtBg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111B32" />
+      <stop offset="100%" stop-color="#080B16" />
+    </linearGradient>
+    <linearGradient id="mtBorder" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7357FF" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#00D9FF" />
+    </linearGradient>
+    <linearGradient id="mtMetal" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FF" />
+      <stop offset="45%" stop-color="#C7D2FE" />
+      <stop offset="100%" stop-color="#7357FF" />
+    </linearGradient>
+    <linearGradient id="mtCyan" x1="20" y1="14" x2="44" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="100%" stop-color="#7357FF" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#mtBg)" stroke="url(#mtBorder)" stroke-width="2" />
+  <path d="M13 46V20L24.5 34L32 25L39.5 34L51 20V46H45V30.5L32 45L19 30.5V46H13Z" fill="url(#mtMetal)" />
+  <path d="M23 15H41L38.5 19.5H34.25V47H29.75V19.5H25.5L23 15Z" fill="url(#mtCyan)" />
+  <circle cx="32" cy="11.5" r="2" fill="#00D9FF" />
+</svg>
